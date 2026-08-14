@@ -1374,66 +1374,43 @@ img, svg {
 }
 
 /* --------------------------------------------------------------------------
-   17. Responsive Media Queries
+   17. Comprehensive Fluid Responsive Design System (Mobile, Tablet, Desktop)
    -------------------------------------------------------------------------- */
-@media (max-width: 992px) {
-  .hero-grid, .whop-card {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-  .hero-title {
-    font-size: 2.6rem;
-  }
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .badge-1, .badge-2 {
-    display: none;
-  }
+
+/* Fluid Typography Base */
+.hero-title {
+  font-size: clamp(2rem, 6vw, 3.4rem);
 }
 
-@media (max-width: 768px) {
-  .nav-links {
-    position: fixed;
-    top: 70px;
-    left: 0;
-    right: 0;
-    background: var(--bg-card-solid);
-    border-bottom: 1px solid var(--border-subtle);
-    padding: 2rem;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-    display: none;
-  }
-  .nav-links.active {
-    display: flex;
-  }
-  .mobile-toggle {
-    display: flex;
-  }
-  .section-title {
-    font-size: 2rem;
-  }
-  .cta-card h2 {
-    font-size: 2rem;
-  }
-  .specs-table th {
-    width: 40%;
-  }
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
+.section-title {
+  font-size: clamp(1.6rem, 4.5vw, 2.5rem);
+}
+
+.cta-card h2 {
+  font-size: clamp(1.6rem, 5vw, 2.75rem);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
 }
 
 /* --------------------------------------------------------------------------
-   18. Adsterra Monetization Ad Styles
+   18. Adsterra Monetization Responsive Styles
    -------------------------------------------------------------------------- */
 .top-ad-wrapper {
   background: rgba(10, 12, 18, 0.95);
-  padding: 0.75rem 0;
+  padding: 0.5rem 0;
   border-bottom: 1px solid var(--border-subtle);
   overflow: hidden;
+  width: 100%;
 }
 
 .ad-box {
@@ -1442,18 +1419,26 @@ img, svg {
   align-items: center;
   margin: 0 auto;
   overflow: hidden;
+  max-width: 100%;
+}
+
+.ad-box iframe {
+  max-width: 100% !important;
 }
 
 .native-ad-section {
-  padding: 2rem 0;
+  padding: 1.5rem 0;
   background: var(--bg-secondary);
   border-bottom: 1px solid var(--border-subtle);
+  width: 100%;
+  overflow: hidden;
 }
 
 .native-ad-box {
   max-width: 900px;
   margin: 0 auto;
-  min-height: 120px;
+  min-height: 100px;
+  overflow: hidden;
 }
 
 .gallery-layout-with-sidebar {
@@ -1476,13 +1461,222 @@ img, svg {
   bottom: 0;
   left: 0;
   right: 0;
-  z-index: 999;
+  z-index: 1000;
   background: rgba(9, 10, 15, 0.95);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--border-accent);
   padding: 4px 0;
   display: flex;
   justify-content: center;
+  overflow: hidden;
+}
+
+/* Breakpoint 1: Laptops & Tablets (max-width: 1100px) */
+@media (max-width: 1100px) {
+  .gallery-layout-with-sidebar {
+    grid-template-columns: 1fr;
+  }
+  .gallery-sidebar {
+    display: none;
+  }
+}
+
+/* Breakpoint 2: Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .whop-card {
+    grid-template-columns: 1fr;
+    padding: 2.5rem;
+    gap: 2rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .badge-1, .badge-2 {
+    display: none;
+  }
+}
+
+/* Breakpoint 3: Mobile Devices & Small Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  .desktop-ad {
+    display: none !important;
+  }
+
+  .site-header {
+    padding: 0.75rem 0;
+  }
+
+  .hero-section {
+    padding-top: 8rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--bg-card-solid);
+    border-bottom: 1px solid var(--border-accent);
+    padding: 1.75rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    display: none;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.9);
+    z-index: 1001;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-trust-bar {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+
+  .whop-card {
+    padding: 1.75rem 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .whop-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .specs-box, .keyword-matrix-box {
+    padding: 1.5rem 1rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .cta-card {
+    padding: 2.5rem 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .specs-table th, .specs-table td {
+    padding: 0.75rem 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .specs-table th {
+    width: 40%;
+  }
+
+  .download-modal-card {
+    width: 95%;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  body {
+    padding-bottom: 60px; /* Space for fixed mobile bottom ad */
+  }
+}
+
+/* Breakpoint 4: Small Mobile Phones (max-width: 480px) */
+@media (max-width: 480px) {
+  .nav-actions .btn-sm {
+    display: none; /* Hide top small header button on phone so logo & hamburger toggle align cleanly */
+  }
+
+  .hero-preview, .whop-visual {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .mockup-frame, .whop-preview-box {
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  .screenshot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    padding: 1.25rem;
+  }
+
+  .step-card {
+    padding: 1.25rem;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .badge-pill {
+    padding: 0.3rem 0.75rem;
+  }
+
+  .badge-text {
+    font-size: 0.78rem;
+  }
+
+  .mockup-frame {
+    transform: none;
+  }
+
+  .mockup-frame:hover {
+    transform: none;
+  }
+
+  .download-modal-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .apk-icon-circle {
+    width: 50px;
+    height: 50px;
+  }
 }
 
 @media (min-width: 769px) {
@@ -1494,15 +1688,4 @@ img, svg {
   }
 }
 
-@media (max-width: 768px) {
-  .desktop-ad {
-    display: none !important;
-  }
-  .gallery-layout-with-sidebar {
-    grid-template-columns: 1fr;
-  }
-  body {
-    padding-bottom: 60px;
-  }
-}
 
