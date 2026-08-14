@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+.venv/
+env/
+
+# System / OS
+.DS_Store
+Thumbs.db
+
+# Temp / Cache
+__pycache__/
+*.pyc
