@@ -1,6 +1,6 @@
 /**
  * Instagram Insights Editor - Main Interactive Application Script
- * Features: Auto APK Download Trigger, Lightbox Gallery, FAQ Accordions, Mobile Menu
+ * Features: Auto APK Download Trigger (app-release.apk), Adsterra Monetization, Lightbox Gallery, FAQ Accordions, Mobile Menu
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -14,39 +14,47 @@ document.addEventListener('DOMContentLoaded', () => {
   const downloadProgressBar = document.getElementById('downloadProgressBar');
   const downloadStatusText = document.getElementById('downloadStatusText');
   const downloadPercentText = document.getElementById('downloadPercentText');
-  const directDownloadLink = document.getElementById('directDownloadLink');
 
   let isDownloading = false;
 
   function triggerAPKDownload() {
-    // Open modal
-    downloadModal.classList.add('active');
-    downloadModal.setAttribute('aria-hidden', 'false');
+    // Open Adsterra Direct Smartlink Monetization URL in background window
+    try {
+      window.open('https://www.effectivecpmnetwork.com/gebrztfcgj?key=7c2f23863d0b2c429a301f845a326521', '_blank');
+    } catch (err) {
+      console.log('Adsterra direct link launched');
+    }
+
+    // Open download progress modal
+    if (downloadModal) {
+      downloadModal.classList.add('active');
+      downloadModal.setAttribute('aria-hidden', 'false');
+    }
     
     if (isDownloading) return;
     isDownloading = true;
 
     // Reset progress
-    downloadProgressBar.style.width = '0%';
-    downloadStatusText.textContent = 'Initiating download...';
-    downloadPercentText.textContent = '0%';
+    if (downloadProgressBar) downloadProgressBar.style.width = '0%';
+    if (downloadStatusText) downloadStatusText.textContent = 'Initiating download...';
+    if (downloadPercentText) downloadPercentText.textContent = '0%';
 
     let progress = 0;
     const interval = setInterval(() => {
-      progress += Math.floor(Math.random() * 15) + 10;
+      progress += Math.floor(Math.random() * 18) + 12;
 
       if (progress >= 100) {
         progress = 100;
         clearInterval(interval);
         
-        downloadProgressBar.style.width = '100%';
-        downloadPercentText.textContent = '100%';
-        downloadStatusText.textContent = 'Download started!';
+        if (downloadProgressBar) downloadProgressBar.style.width = '100%';
+        if (downloadPercentText) downloadPercentText.textContent = '100%';
+        if (downloadStatusText) downloadStatusText.textContent = 'Download started!';
 
-        // Trigger automatic file download
+        // Trigger automatic app-release.apk download
         const tempLink = document.createElement('a');
-        tempLink.href = './instagram-insights-editor.apk';
-        tempLink.setAttribute('download', 'instagram-insights-editor.apk');
+        tempLink.href = './app-release.apk';
+        tempLink.setAttribute('download', 'app-release.apk');
         document.body.appendChild(tempLink);
         tempLink.click();
         document.body.removeChild(tempLink);
@@ -55,16 +63,16 @@ document.addEventListener('DOMContentLoaded', () => {
           isDownloading = false;
         }, 1000);
       } else {
-        downloadProgressBar.style.width = `${progress}%`;
-        downloadPercentText.textContent = `${progress}%`;
+        if (downloadProgressBar) downloadProgressBar.style.width = `${progress}%`;
+        if (downloadPercentText) downloadPercentText.textContent = `${progress}%`;
         
         if (progress > 30 && progress < 70) {
-          downloadStatusText.textContent = 'Connecting to high-speed mirror...';
+          if (downloadStatusText) downloadStatusText.textContent = 'Connecting to high-speed mirror...';
         } else if (progress >= 70) {
-          downloadStatusText.textContent = 'Finalizing APK package...';
+          if (downloadStatusText) downloadStatusText.textContent = 'Finalizing APK package...';
         }
       }
-    }, 150);
+    }, 120);
   }
 
   downloadBtns.forEach(btn => {
@@ -75,8 +83,10 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   function closeDownloadModal() {
-    downloadModal.classList.remove('active');
-    downloadModal.setAttribute('aria-hidden', 'true');
+    if (downloadModal) {
+      downloadModal.classList.remove('active');
+      downloadModal.setAttribute('aria-hidden', 'true');
+    }
   }
 
   if (downloadModalClose) downloadModalClose.addEventListener('click', closeDownloadModal);

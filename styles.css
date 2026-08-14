@@ -1425,3 +1425,84 @@ img, svg {
     grid-template-columns: 1fr;
   }
 }
+
+/* --------------------------------------------------------------------------
+   18. Adsterra Monetization Ad Styles
+   -------------------------------------------------------------------------- */
+.top-ad-wrapper {
+  background: rgba(10, 12, 18, 0.95);
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.ad-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.native-ad-section {
+  padding: 2rem 0;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.native-ad-box {
+  max-width: 900px;
+  margin: 0 auto;
+  min-height: 120px;
+}
+
+.gallery-layout-with-sidebar {
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.gallery-sidebar {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sticky-mobile-ad {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(9, 10, 15, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border-accent);
+  padding: 4px 0;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 769px) {
+  .mobile-ad {
+    display: none !important;
+  }
+  .sticky-mobile-ad {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-ad {
+    display: none !important;
+  }
+  .gallery-layout-with-sidebar {
+    grid-template-columns: 1fr;
+  }
+  body {
+    padding-bottom: 60px;
+  }
+}
+
