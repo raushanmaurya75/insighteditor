@@ -1,6 +1,6 @@
 /**
  * Instagram Insights Editor - Main Interactive Application Script
- * Features: Auto APK Download Trigger (app-release.apk), Adsterra Monetization, Lightbox Gallery, FAQ Accordions, Mobile Menu
+ * Features: Auto APK Download Trigger (instagram-insight-editor.apk), Adsterra Monetization, Lightbox Gallery, FAQ Accordions, Mobile Menu
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -51,10 +51,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (downloadPercentText) downloadPercentText.textContent = '100%';
         if (downloadStatusText) downloadStatusText.textContent = 'Download started!';
 
-        // Trigger automatic app-release.apk download
+        // Trigger automatic instagram-insight-editor.apk download
         const tempLink = document.createElement('a');
-        tempLink.href = './app-release.apk';
-        tempLink.setAttribute('download', 'app-release.apk');
+        tempLink.href = './instagram-insight-editor.apk';
+        tempLink.setAttribute('download', 'instagram-insight-editor.apk');
         document.body.appendChild(tempLink);
         tempLink.click();
         document.body.removeChild(tempLink);
