@@ -18,11 +18,11 @@ document.addEventListener('DOMContentLoaded', () => {
   let isDownloading = false;
 
   function triggerAPKDownload() {
-    // Open Adsterra Direct Smartlink Monetization URL in background window
+    // Open Monetag High-Converting Smartlink in new window
     try {
-      window.open('https://www.effectivecpmnetwork.com/gebrztfcgj?key=7c2f23863d0b2c429a301f845a326521', '_blank');
+      window.open('https://omg10.com/4/11727403', '_blank', 'noopener');
     } catch (err) {
-      console.log('Adsterra direct link launched');
+      console.log('Monetag direct link triggered');
     }
 
     // Open download progress modal
