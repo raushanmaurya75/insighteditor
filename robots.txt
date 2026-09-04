@@ -1,0 +1,7 @@
+﻿User-agent: *
+Allow: /
+
+# Disallow APK files from being indexed (save crawl budget)
+Disallow: /*.apk
+
+Sitemap: https://insighteditor.in/sitemap.xml
