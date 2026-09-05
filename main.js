@@ -1,6 +1,6 @@
 /**
  * Instagram Insights Editor - Main Interactive Application Script
- * Features: Auto APK Download Trigger (instagram-insight-editor.apk), Adsterra Monetization, Lightbox Gallery, FAQ Accordions, Mobile Menu
+ * Features: Auto APK Download Trigger (instagram-insight-editor.apk), Lightbox Gallery, FAQ Accordions, Mobile Menu
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -18,13 +18,6 @@ document.addEventListener('DOMContentLoaded', () => {
   let isDownloading = false;
 
   function triggerAPKDownload() {
-    // Open Monetag High-Converting Smartlink in new window
-    try {
-      window.open('https://omg10.com/4/11727403', '_blank', 'noopener');
-    } catch (err) {
-      console.log('Monetag direct link triggered');
-    }
-
     // Open download progress modal
     if (downloadModal) {
       downloadModal.classList.add('active');
