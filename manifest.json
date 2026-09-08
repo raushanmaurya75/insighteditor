@@ -1,0 +1,21 @@
+{
+  "name": "Insights Editor APK",
+  "short_name": "Insights Editor",
+  "description": "Free Android app to edit Instagram Reel analytics live on-screen for Whop and Clipster creators.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#090a0f",
+  "theme_color": "#090a0f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/"
+}

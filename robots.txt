@@ -1,7 +1,15 @@
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /insights-editor-apk
+Allow: /insights-editor-apk.html
 
 # Allow AI Agents and Search Engines
+User-agent: Googlebot
+Allow: /
+Allow: /assets/
+Crawl-delay: 1
+
 User-agent: GPTBot
 Allow: /
 
