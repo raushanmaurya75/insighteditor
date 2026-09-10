@@ -1,28 +1,68 @@
+# Robots.txt for Insight Editor APK
+# Website: https://insighteditor.vercel.app/
+
 User-agent: *
 Allow: /
 Allow: /assets/
 Allow: /insights-editor-apk
 Allow: /insights-editor-apk.html
+Allow: /llms.txt
+Disallow: /*.apk
 
-# Allow AI Agents and Search Engines
+# ----------------------------------------------------
+# Google Search & Google Gemini AI Crawlers
+# ----------------------------------------------------
 User-agent: Googlebot
 Allow: /
 Allow: /assets/
-Crawl-delay: 1
+Disallow: /*.apk
 
+User-agent: Googlebot-Image
+Allow: /assets/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: GoogleOther-Image
+Allow: /
+
+User-agent: GoogleOther-Video
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: VertexAICrawler
+Allow: /
+
+# ----------------------------------------------------
+# OpenAI / ChatGPT
+# ----------------------------------------------------
 User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: PerplexityBot
-Allow: /
-
+# ----------------------------------------------------
+# Anthropic Claude
+# ----------------------------------------------------
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: anthropic-ai
+Allow: /
+
+# ----------------------------------------------------
+# Perplexity AI & Apple Intelligence
+# ----------------------------------------------------
+User-agent: PerplexityBot
 Allow: /
 
 User-agent: Applebot-Extended
@@ -31,8 +71,8 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Disallow APK direct indexing to save crawl budget
-Disallow: /*.apk
-
+# ----------------------------------------------------
+# Sitemap & AI Knowledge
+# ----------------------------------------------------
 Sitemap: https://insighteditor.vercel.app/sitemap.xml
-# AI Knowledge File: https://insighteditor.vercel.app/llms.txt
+# LLMs Knowledge Base: https://insighteditor.vercel.app/llms.txt
