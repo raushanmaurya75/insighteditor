@@ -1180,65 +1180,65 @@ img, svg {
   position: relative;
   z-index: 1;
   width: 90%;
-  max-width: 480px;
+  max-width: 470px;
   background: var(--bg-card-solid);
   border: 1px solid var(--border-accent);
   border-radius: var(--radius-xl);
-  padding: 2.5rem;
+  padding: 1.75rem 1.5rem 1.5rem 1.5rem;
   box-shadow: var(--shadow-lg), var(--shadow-glow);
   text-align: center;
-  max-height: 92vh;
+  max-height: 94vh;
   overflow-y: auto;
 }
 
 .download-modal-close {
   position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
+  top: 1rem;
+  right: 1.1rem;
   color: var(--text-secondary);
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   line-height: 1;
 }
 
 .apk-icon-circle {
-  width: 64px;
-  height: 64px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   background: rgba(139, 92, 246, 0.15);
   border: 1px solid var(--border-accent);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 1.25rem auto;
+  margin: 0 auto 0.65rem auto;
 }
 
 .download-modal-header h3 {
   font-family: var(--font-heading);
-  font-size: 1.35rem;
+  font-size: 1.22rem;
   font-weight: 800;
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.2rem;
 }
 
 .apk-filename {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   color: var(--text-muted);
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.85rem;
 }
 
 .download-progress-box {
   background: var(--bg-main);
   border-radius: var(--radius-md);
-  padding: 1.25rem;
+  padding: 0.85rem 1rem;
   border: 1px solid var(--border-subtle);
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.85rem;
 }
 
 .progress-bar-bg {
-  height: 10px;
+  height: 8px;
   background: rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-full);
   overflow: hidden;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .progress-bar-fill {
@@ -1257,57 +1257,17 @@ img, svg {
   font-weight: 500;
 }
 
-.download-trust-banner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  font-size: 0.8rem;
-  color: var(--accent-emerald);
-  margin-bottom: 1.5rem;
-}
-
-.download-instructions {
-  text-align: left;
-  background: rgba(255, 255, 255, 0.02);
-  border-radius: var(--radius-md);
-  padding: 1.25rem;
-  margin-bottom: 1.5rem;
-  border: 1px solid var(--border-subtle);
-}
-
-.download-instructions h4 {
-  font-size: 0.85rem;
-  color: var(--text-primary);
-  margin-bottom: 0.6rem;
-  font-weight: 700;
-}
-
-.download-instructions ol {
-  padding-left: 1.2rem;
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-
-.download-modal-footer {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
 .btn-telegram {
-  background: rgba(42, 171, 238, 0.12);
+  background: rgba(42, 171, 238, 0.16);
   color: #38bdf8;
-  border: 1px solid rgba(56, 189, 248, 0.35);
-  box-shadow: 0 4px 14px rgba(34, 158, 217, 0.15);
-  font-size: 0.92rem;
-  padding: 0.85rem 1.25rem;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  box-shadow: 0 4px 14px rgba(34, 158, 217, 0.18);
+  font-size: 0.9rem;
+  padding: 0.75rem 1rem;
   white-space: normal;
   text-align: center;
   line-height: 1.35;
+  margin-bottom: 0.85rem;
 }
 
 .btn-telegram:hover {
@@ -1330,14 +1290,50 @@ img, svg {
   transform: scale(1.1) rotate(-8deg);
 }
 
-.download-telegram-note {
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  margin-top: 0.15rem;
+.download-trust-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--accent-emerald);
+  margin-bottom: 0.85rem;
 }
 
-.download-telegram-note strong {
-  color: #38bdf8;
+.download-instructions {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.85rem;
+  border: 1px solid var(--border-subtle);
+}
+
+.download-instructions h4 {
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.download-instructions ol {
+  padding-left: 1.15rem;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.download-modal-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.download-modal-footer .btn {
+  font-size: 0.85rem;
+  padding: 0.65rem 1rem;
 }
 
 
