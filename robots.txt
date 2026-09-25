@@ -4,6 +4,8 @@
 User-agent: *
 Allow: /
 Allow: /assets/
+Allow: /insights-editor-apk
+Allow: /insights-editor-apk.html
 Allow: /llms.txt
 Disallow: /*.apk
 
@@ -73,4 +75,5 @@ Allow: /
 # Sitemap & AI Knowledge
 # ----------------------------------------------------
 Sitemap: https://insighteditor.vercel.app/sitemap.xml
+# LLMs Knowledge Base: https://insighteditor.vercel.app/llms.txt
 # LLMs Knowledge Base: https://insighteditor.vercel.app/llms.txt
