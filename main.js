@@ -15,26 +15,51 @@ document.addEventListener('DOMContentLoaded', () => {
   const downloadStatusText = document.getElementById('downloadStatusText');
   const downloadPercentText = document.getElementById('downloadPercentText');
 
-  let isDownloading = false;
+  const APK_DOWNLOAD_URL = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
+
+  function startFileDownload() {
+    // 1. Trigger via hidden iframe (standard technique for background file downloads without navigating)
+    try {
+      const iframe = document.createElement('iframe');
+      iframe.style.display = 'none';
+      iframe.src = APK_DOWNLOAD_URL;
+      document.body.appendChild(iframe);
+      setTimeout(() => {
+        if (document.body.contains(iframe)) {
+          document.body.removeChild(iframe);
+        }
+      }, 10000);
+    } catch (err) {
+      console.error(err);
+    }
+
+    // 2. Also trigger direct location assign as secondary guarantee
+    setTimeout(() => {
+      window.location.assign(APK_DOWNLOAD_URL);
+    }, 500);
+  }
 
   function triggerAPKDownload() {
-    // Open download progress modal
+    // Open download progress modal immediately
     if (downloadModal) {
       downloadModal.classList.add('active');
       downloadModal.setAttribute('aria-hidden', 'false');
     }
 
+    // Start download stream immediately on user gesture
+    startFileDownload();
+
     if (isDownloading) return;
     isDownloading = true;
 
-    // Reset progress
+    // Reset progress UI
     if (downloadProgressBar) downloadProgressBar.style.width = '0%';
     if (downloadStatusText) downloadStatusText.textContent = 'Initiating download...';
     if (downloadPercentText) downloadPercentText.textContent = '0%';
 
     let progress = 0;
     const interval = setInterval(() => {
-      progress += Math.floor(Math.random() * 18) + 12;
+      progress += Math.floor(Math.random() * 20) + 15;
 
       if (progress >= 100) {
         progress = 100;
@@ -43,18 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (downloadProgressBar) downloadProgressBar.style.width = '100%';
         if (downloadPercentText) downloadPercentText.textContent = '100%';
         if (downloadStatusText) downloadStatusText.textContent = 'Download started!';
-
-        // Trigger direct download from GitHub release (window.location ensures download starts without popup blockers)
-        const apkUrl = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
-        
-        window.location.href = apkUrl;
-
-        const tempLink = document.createElement('a');
-        tempLink.href = apkUrl;
-        tempLink.setAttribute('download', 'instagram-insight-editor.apk');
-        document.body.appendChild(tempLink);
-        tempLink.click();
-        document.body.removeChild(tempLink);
 
         setTimeout(() => {
           isDownloading = false;
@@ -69,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (downloadStatusText) downloadStatusText.textContent = 'Finalizing APK package...';
         }
       }
-    }, 120);
+    }, 100);
   }
 
   downloadBtns.forEach(btn => {
