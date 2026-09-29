@@ -1,0 +1,2 @@
+# Exclude heavy APK file from Vercel deployment bundle
+instagram-insight-editor.apk

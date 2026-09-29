@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
       downloadModal.classList.add('active');
       downloadModal.setAttribute('aria-hidden', 'false');
     }
-    
+
     if (isDownloading) return;
     isDownloading = true;
 
@@ -39,15 +39,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (progress >= 100) {
         progress = 100;
         clearInterval(interval);
-        
+
         if (downloadProgressBar) downloadProgressBar.style.width = '100%';
         if (downloadPercentText) downloadPercentText.textContent = '100%';
         if (downloadStatusText) downloadStatusText.textContent = 'Download started!';
 
-        // Trigger automatic instagram-insight-editor.apk download
+        // Trigger automatic instagram-insight-editor.apk download directly from public GitHub repo (0 Vercel bandwidth)
         const tempLink = document.createElement('a');
-        tempLink.href = './instagram-insight-editor.apk';
+        tempLink.href = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/raw/main/instagram-insight-editor.apk';
         tempLink.setAttribute('download', 'instagram-insight-editor.apk');
+        tempLink.setAttribute('target', '_blank');
+        tempLink.setAttribute('rel', 'noopener noreferrer');
         document.body.appendChild(tempLink);
         tempLink.click();
         document.body.removeChild(tempLink);
@@ -58,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         if (downloadProgressBar) downloadProgressBar.style.width = `${progress}%`;
         if (downloadPercentText) downloadPercentText.textContent = `${progress}%`;
-        
+
         if (progress > 30 && progress < 70) {
           if (downloadStatusText) downloadStatusText.textContent = 'Connecting to high-speed mirror...';
         } else if (progress >= 70) {
