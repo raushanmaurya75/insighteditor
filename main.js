@@ -15,7 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const downloadStatusText = document.getElementById('downloadStatusText');
   const downloadPercentText = document.getElementById('downloadPercentText');
 
-  const APK_DOWNLOAD_URL = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
+  // Dynamic server-routed APK endpoint (never cached on client devices, instantly reflects vercel.json updates)
+  const APK_DOWNLOAD_URL = '/instagram-insight-editor.apk';
   let isDownloading = false;
 
   function startFileDownload() {
