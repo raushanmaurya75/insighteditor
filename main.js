@@ -44,9 +44,13 @@ document.addEventListener('DOMContentLoaded', () => {
         if (downloadPercentText) downloadPercentText.textContent = '100%';
         if (downloadStatusText) downloadStatusText.textContent = 'Download started!';
 
-        // Trigger automatic instagram-insight-editor.apk download directly from GitHub release (0 Vercel bandwidth)
+        // Trigger direct download from GitHub release (window.location ensures download starts without popup blockers)
+        const apkUrl = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
+        
+        window.location.href = apkUrl;
+
         const tempLink = document.createElement('a');
-        tempLink.href = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
+        tempLink.href = apkUrl;
         tempLink.setAttribute('download', 'instagram-insight-editor.apk');
         document.body.appendChild(tempLink);
         tempLink.click();
