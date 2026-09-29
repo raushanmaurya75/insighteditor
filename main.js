@@ -48,8 +48,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const tempLink = document.createElement('a');
         tempLink.href = 'https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk';
         tempLink.setAttribute('download', 'instagram-insight-editor.apk');
-        tempLink.setAttribute('target', '_blank');
-        tempLink.setAttribute('rel', 'noopener noreferrer');
         document.body.appendChild(tempLink);
         tempLink.click();
         document.body.removeChild(tempLink);
