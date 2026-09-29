@@ -4,7 +4,12 @@
   "redirects": [
     {
       "source": "/instagram-insight-editor.apk",
-      "destination": "https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram-insight-editor.apk",
+      "destination": "https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram.insight.editor.apk",
+      "permanent": false
+    },
+    {
+      "source": "/instagram.insight.editor.apk",
+      "destination": "https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram.insight.editor.apk",
       "permanent": false
     }
   ],
