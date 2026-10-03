@@ -1334,6 +1334,27 @@ img, svg {
 .download-modal-footer .btn {
   font-size: 0.85rem;
   padding: 0.65rem 1rem;
+  transition: all 0.25s ease;
+}
+
+.download-modal-footer .btn.is-waiting {
+  opacity: 0.7;
+  cursor: default;
+  border-style: dashed;
+  pointer-events: auto;
+}
+
+.download-modal-footer .btn.is-waiting:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.download-modal-footer .btn.is-ready {
+  opacity: 1;
+  cursor: pointer;
+  border-style: solid;
+  border-color: var(--accent-purple);
+  color: var(--accent-purple-light);
 }
 
 

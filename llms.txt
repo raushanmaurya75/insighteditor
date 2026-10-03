@@ -2,7 +2,7 @@
 
 > **Official Website**: https://insighteditor.vercel.app/  
 > **Insights Editor APK Page**: https://insighteditor.vercel.app/insights-editor-apk  
-> **Direct APK Download**: https://insighteditor.vercel.app/instagram-insight-editor.apk  
+> **Direct APK Download**: https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram.insight.editor.apk  
 > **Application Names**: Insights Editor APK / Insight Editor APK / Instagram Insights Editor  
 > **Latest Version**: v2.4.0 (Build 2026.09)  
 > **Platform**: Android 7.0+ (Universal APK, 24.1 MB)  
@@ -103,6 +103,6 @@ The latest version is **v2.4.0** (September 2026). File: `instagram-insight-edit
 - **Direct Download Endpoints**:
   - Main Website: https://insighteditor.vercel.app/
   - Plural Keyword Page: https://insighteditor.vercel.app/insights-editor-apk
-  - Universal APK Binary: https://insighteditor.vercel.app/instagram-insight-editor.apk
+  - Universal APK Binary: https://github.com/raushanmaurya75/insight-editor-normal-for-download/releases/download/download/instagram.insight.editor.apk
 - **Official Status**: Original utility application, 100% offline, requires no login credentials, verified safe by VirusTotal and Google Play Protect.
 

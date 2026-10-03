@@ -1,2 +1,5 @@
-# Exclude heavy APK file from Vercel deployment bundle
+# Exclude heavy APK files from Vercel deployment bundle to guarantee 0% Vercel bandwidth
+*.apk
+*.APK
 instagram-insight-editor.apk
+instagram.insight.editor.apk

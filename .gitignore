@@ -10,3 +10,7 @@ Thumbs.db
 # Temp / Cache
 __pycache__/
 *.pyc
+
+# Heavy binaries
+*.apk
+*.APK
