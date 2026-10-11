@@ -5,8 +5,8 @@
   <!-- Main Page: Insight Editor APK (already ranking #1) -->
   <url>
     <loc>https://insighteditor.vercel.app/</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://insighteditor.vercel.app/assets/image.webp</image:loc>
@@ -43,8 +43,8 @@
   <!-- New Page: Insights Editor APK (targeting plural keyword) -->
   <url>
     <loc>https://insighteditor.vercel.app/insights-editor-apk</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://insighteditor.vercel.app/assets/image.webp</image:loc>

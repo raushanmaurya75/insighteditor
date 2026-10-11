@@ -1,5 +1,6 @@
 # Robots.txt for Insight Editor APK
 # Website: https://insighteditor.vercel.app/
+# Last Updated: October 2026
 
 User-agent: *
 Allow: /
@@ -50,6 +51,9 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 # ----------------------------------------------------
 # Anthropic Claude
 # ----------------------------------------------------
@@ -57,6 +61,9 @@ User-agent: ClaudeBot
 Allow: /
 
 User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
 Allow: /
 
 # ----------------------------------------------------
@@ -72,8 +79,43 @@ User-agent: CCBot
 Allow: /
 
 # ----------------------------------------------------
+# Meta AI
+# ----------------------------------------------------
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# ----------------------------------------------------
+# DuckDuckGo AI
+# ----------------------------------------------------
+User-agent: DuckAssistBot
+Allow: /
+
+# ----------------------------------------------------
+# Bing / Microsoft Copilot
+# ----------------------------------------------------
+User-agent: Bingbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+# ----------------------------------------------------
+# ByteDance / TikTok AI
+# ----------------------------------------------------
+User-agent: Bytespider
+Allow: /
+
+# ----------------------------------------------------
+# Yandex
+# ----------------------------------------------------
+User-agent: YandexBot
+Allow: /
+
+# ----------------------------------------------------
 # Sitemap & AI Knowledge
 # ----------------------------------------------------
 Sitemap: https://insighteditor.vercel.app/sitemap.xml
-# LLMs Knowledge Base: https://insighteditor.vercel.app/llms.txt
 # LLMs Knowledge Base: https://insighteditor.vercel.app/llms.txt
