@@ -1,6 +1,6 @@
 # Robots.txt for Insight Editor APK
 # Website: https://insighteditor.vercel.app/
-# Last Updated: October 2026
+# Official Software Utility & Android APK Download Hub (Evergreen)
 
 User-agent: *
 Allow: /

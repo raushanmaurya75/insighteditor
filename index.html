@@ -32,7 +32,8 @@
   <meta name="google-extended" content="index, follow">
   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="rating" content="general">
-  <meta name="revisit-after" content="3 days">
+  <meta name="application-name" content="Insight Editor">
+  <meta name="apple-mobile-web-app-title" content="Insight Editor">
   <meta name="language" content="English">
   <meta name="geo.region" content="IN">
   <meta name="geo.placename" content="India">
@@ -124,6 +125,7 @@
         "description": "Official download portal for Insight Editor APK — edit Instagram Reel reach, retention curves, and live analytics on-screen for Whop and Clipster content approval.",
         "isPartOf": { "@id": "https://insighteditor.vercel.app/#website" },
         "inLanguage": "en-US",
+        "mainEntity": { "@id": "https://insighteditor.vercel.app/#software" },
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": [".snippet-heading", ".snippet-content p", ".hero-title", ".hero-description"]
@@ -152,7 +154,7 @@
         ]
       },
       {
-        "@type": "SoftwareApplication",
+        "@type": ["SoftwareApplication", "MobileApplication", "WebApplication"],
         "@id": "https://insighteditor.vercel.app/#software",
         "name": "Instagram Insights Editor",
         "url": "https://insighteditor.vercel.app/",
@@ -162,9 +164,11 @@
           "Instagram Insight Editor APK",
           "Insights Editor App",
           "Instagram Analytics Editor for Whop",
-          "Instagram Reel Analytics Editor"
+          "Instagram Reel Analytics Editor",
+          "Insights APK",
+          "InsightsAPK"
         ],
-        "operatingSystem": "Android 7.0 and up",
+        "operatingSystem": "Android 7.0 and up (Android 7.0 - Android 15+)",
         "applicationCategory": "UtilitiesApplication",
         "applicationSubCategory": "Multimedia & Content Approval Tool",
         "author": {
@@ -180,7 +184,8 @@
         "offers": {
           "@type": "Offer",
           "price": "0.00",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -189,12 +194,12 @@
           "bestRating": "5",
           "worstRating": "1"
         },
-        "downloadUrl": "https://t.me/insighteditorapk/16",
+        "downloadUrl": "https://insighteditor.vercel.app/instagram-insight-editor.apk",
+        "installUrl": "https://insighteditor.vercel.app/instagram-insight-editor.apk",
         "fileSize": "24.1 MB",
-        "softwareVersion": "2.4.0",
-        "datePublished": "2026-01-15",
-        "dateModified": "2026-10-11",
-        "description": "Instagram Insights Editor is a free Android utility APK built for Whop creators, Whop India sellers, and Clipster video editors to edit Instagram Reel analytics live on-screen for client approval and screen recording video proof. Also known as Insights APK and InsightsAPK.",
+        "softwareVersion": "2.4.0 (Latest Stable Release)",
+        "isAccessibleForFree": true,
+        "description": "Instagram Insights Editor is an evergreen, free Android utility software tool built for Whop creators, Whop India sellers, and Clipster video editors to edit Instagram Reel analytics live on-screen for client approval and screen recording video proof. Also known as Insights APK and InsightsAPK.",
         "featureList": [
           "Live on-screen screen recording support",
           "Reel overview reach and view count editor",
@@ -264,25 +269,25 @@
             "@type": "HowToStep",
             "name": "Download the APK",
             "text": "Visit https://insighteditor.vercel.app/ and tap 'Download Instagram Insights Editor APK' to save instagram-insight-editor.apk (24.1 MB).",
-            "url": "https://insighteditor.vercel.app/#heroDownloadBtn"
+            "url": "https://insighteditor.vercel.app/"
           },
           {
             "@type": "HowToStep",
             "name": "Open the Downloaded File",
             "text": "Open your Android Notification Drawer or Downloads folder and tap instagram-insight-editor.apk.",
-            "url": "https://insighteditor.vercel.app/#specs"
+            "url": "https://insighteditor.vercel.app/"
           },
           {
             "@type": "HowToStep",
             "name": "Enable Unknown Sources",
             "text": "When prompted by Android security, toggle 'Allow installation from this source' in Settings.",
-            "url": "https://insighteditor.vercel.app/#specs"
+            "url": "https://insighteditor.vercel.app/"
           },
           {
             "@type": "HowToStep",
             "name": "Launch and Edit Live Metrics",
             "text": "Open Insight Editor, customize your Reel views, retention graphs, and country demographics live on screen, and screen record video proof.",
-            "url": "https://insighteditor.vercel.app/#features"
+            "url": "https://insighteditor.vercel.app/"
           }
         ]
       },
@@ -383,7 +388,7 @@
             "name": "What is the latest version of Insight Editor APK?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The latest version of Insight Editor APK is v2.4.0 (released September 2026), file: instagram-insight-editor.apk (24.1 MB). It supports Android 7.0 through Android 15+. Download the latest version free at https://insighteditor.vercel.app/."
+              "text": "The latest version of Insight Editor APK is v2.4.0 (Latest Official Stable Release), file: instagram-insight-editor.apk (24.1 MB). It is continuously maintained and supports Android 7.0 through Android 15+. Download the official latest version free at https://insighteditor.vercel.app/."
             }
           }
         ]
@@ -1034,8 +1039,8 @@
                   <td>Insights Editor Team (Official Release)</td>
                 </tr>
                 <tr>
-                  <th>Last Updated</th>
-                  <td>September 2026 (v2.4.0 Stable Build)</td>
+                  <th>Release Status</th>
+                  <td>Latest Official Stable Release (v2.4.0 • Active Build)</td>
                 </tr>
                 <tr>
                   <th>License</th>
