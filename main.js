@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const directDownloadBtnText = document.getElementById('directDownloadBtnText');
 
   // Official Telegram APK Download URL
-  const APK_DOWNLOAD_URL = 'https://t.me/insighteditorapk/16';
+  const APK_DOWNLOAD_URL = 'https://t.me/insighteditorapk/113';
 
   let redirectTimeout = null;
   let progressInterval = null;
