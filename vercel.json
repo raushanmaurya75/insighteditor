@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/insights-editor-apk",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/insights-editor-apk.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/instagram-insight-editor.apk",
       "destination": "https://t.me/insighteditorapk/113",
       "permanent": false
@@ -54,7 +64,7 @@
       "headers": [
         {
           "key": "X-Robots-Tag",
-          "value": "all, index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+          "value": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         },
         {
           "key": "X-Content-Type-Options",

@@ -5,8 +5,6 @@
 User-agent: *
 Allow: /
 Allow: /assets/
-Allow: /insights-editor-apk
-Allow: /insights-editor-apk.html
 Allow: /llms.txt
 Disallow: /*.apk
 
