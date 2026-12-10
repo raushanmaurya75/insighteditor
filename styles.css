@@ -1884,3 +1884,93 @@ img, svg {
   }
 }
 
+
+/* --------------------------------------------------------------------------
+   Rebuild additions: subpage hero, breadcrumb, prose (insights-editor-apk,
+   instagram-insights-editor-apk-for-whop, instagram-analytics-editor)
+   -------------------------------------------------------------------------- */
+.page-hero {
+  padding: 9.5rem 0 3rem;
+  text-align: center;
+  position: relative;
+}
+
+.page-hero .hero-title {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.breadcrumb a {
+  color: var(--accent-purple);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-lead {
+  max-width: 780px;
+  margin: 0 auto 2rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.prose-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.prose-card h3 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.prose-card h3:first-child {
+  margin-top: 0;
+}
+
+.prose-card p,
+.prose-card li {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.prose-card ul,
+.prose-card ol {
+  margin: 0.5rem 0 1rem 1.25rem;
+}
+
+.prose-card a {
+  color: var(--accent-purple);
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 7.5rem 0 2rem;
+  }
+
+  .prose-card {
+    padding: 1.5rem 1.25rem;
+    border-radius: var(--radius-md);
+  }
+}

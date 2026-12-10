@@ -1,43 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- Main Page: Insight Editor APK -->
-  <url>
-    <loc>https://insighteditor.vercel.app/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/image.webp</image:loc>
-      <image:title>Insight Editor APK - Reel Overview &amp; Summary Stats Editor</image:title>
-      <image:caption>Instagram Insights Editor APK - Reel Analytics Editor for Whop and Clipster</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/WhatsApp%20Image%202026-08-14%20at%204.20.52%20PM%20(1).webp</image:loc>
-      <image:title>Instagram Insight Editor APK - Engagement Actions Editor</image:title>
-      <image:caption>Insight Editor App - Edit Instagram Reel Likes Comments Shares for Whop</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/WhatsApp%20Image%202026-08-14%20at%204.20.54%20PM.webp</image:loc>
-      <image:title>Instagram Insights Editor for Whop - Retention Graph Curve Editor</image:title>
-      <image:caption>Insight Editor APK - Watch Time Retention Graph Editor for Clipster</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/WhatsApp%20Image%202026-08-14%20at%204.21.00%20PM.webp</image:loc>
-      <image:title>Instagram Analytics Editor for Whop - Audience Demographics Editor</image:title>
-      <image:caption>Insight Editor APK - Audience Country and Follower Split Editor</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/WhatsApp%20Image%202026-08-14%20at%204.20.52%20PM.webp</image:loc>
-      <image:title>Insights Editor App APK - Like Watch Graph Editor</image:title>
-      <image:caption>Instagram Insights Editor APK - When People Liked Your Reel Graph</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://insighteditor.vercel.app/assets/WhatsApp%20Image%202026-08-14%20at%204.20.58%20PM.webp</image:loc>
-      <image:title>Instagram Insights Editor for Clipster - Screen Recording View</image:title>
-      <image:caption>Insight Editor APK - Native Instagram Dark Theme Screen Record</image:caption>
-    </image:image>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://insighteditor.vercel.app/</loc></url>
+  <url><loc>https://insighteditor.vercel.app/insights-editor-apk</loc></url>
+  <url><loc>https://insighteditor.vercel.app/instagram-insights-editor-apk-for-whop</loc></url>
+  <url><loc>https://insighteditor.vercel.app/instagram-analytics-editor</loc></url>
+  <url><loc>https://insighteditor.vercel.app/about</loc></url>
+  <url><loc>https://insighteditor.vercel.app/how-to-use</loc></url>
+  <url><loc>https://insighteditor.vercel.app/privacy</loc></url>
+  <url><loc>https://insighteditor.vercel.app/terms</loc></url>
 </urlset>
